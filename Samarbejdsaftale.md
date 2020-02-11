@@ -24,12 +24,13 @@
 
 **Organisering ved møder**
    * Til hvert vejledermøde skal der findes en referent og en ordstyrer, der vil følge nedenstående rækkefølge:
-      * Anders
-      * Danny
-      * Samuel
-      * Vincent
-      * Emma
-      * Lasse
+     1. Dan
+     2. Tarik
+     3. Danny
+     4. Mark
+     5. Timmy
+     6. Abdul
+
    * Referenten står også for logbog
 
 **Arbejdsfordeling**
@@ -38,7 +39,7 @@
    * Huske at hjælpe hinanden når der er brug for det. 
 
 **Værktøjer** 
-   * Alt skriftligt arbejde vil foregå på microsoft teams, mens alt arbejde med koder foregår på valgfrit program. 
+   * Alt skriftligt arbejde vil foregå på microsoft word, mens alt arbejde med koder foregår på valgfrit program. 
    * På github vil alt vores arbejde komme til at være, det vil sige alt skriftligt arbejde, koder og logbog.   
    * Kommunikation vil foregå på Facebook og Discord. 
 
@@ -46,8 +47,8 @@
 | Kontaktoplysninger |                                          |
 |--------------------|------------------------------------------|
 | Dan Nguyen         | dangu19@student.sdu.dk |
-| Tarik Oksuz        | embov17@student.sdu.dk  |
-| Danny Ly           | lasch19@student.sdu.dk  |
+| Tarik Oksuz        | tauks19@student.sdu.dk  |
+| Danny Ly           | daly19@student.sdu.dk  |
 | Mark Han           | maha619@student.sdu.dk  |
-| Timmy Tran         | ttran19@student.sdu.dk    |
-| Abdul Akhtar       | sanjr19@student.sdu.dk  |
+| Timmy Tran         | ttran19@student.sdu.dk  |
+| Abdul Akhtar       | abakh19@student.sdu.dk  |
