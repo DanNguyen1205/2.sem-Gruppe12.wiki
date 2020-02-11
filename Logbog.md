@@ -1,4 +1,4 @@
-## Tirsdag - Projektarbejde
+## Tirsdag 11/02-2020 - Projektarbejde
 **Sted:** ø22-508-0 plads E.
 **Tidspunkt:** 8:00-15:30
 
