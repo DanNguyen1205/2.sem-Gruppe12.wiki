@@ -1,11 +1,12 @@
 ## Tirsdag - Projektarbejde
 **Sted:** ø22-508-0 plads E.
 **Tidspunkt:** 8:00-15:30
+
 **Forberedelse:**  
 Være færdige med vores samarbejdsaftale, vejlederaftale. 
 
 **Dagsorden:**  
-
+Godkende samarbejdsaftale, vejlederaftale. Finde ud af hvad vi skal gå i gang med. 
 
 **Tilstede:**  Danny, Tarik, Mark, Abdul, Dan og Timmy
 
