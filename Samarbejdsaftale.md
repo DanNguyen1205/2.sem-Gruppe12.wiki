@@ -40,8 +40,8 @@
 
 **Værktøjer** 
    * Alt skriftligt arbejde vil foregå på microsoft office applikationer via microsoft teams, mens alt arbejde med koder foregår på valgfrit program. 
-   * På github vil alt vores arbejde komme til at være, det vil sige alt skriftligt arbejde, koder og logbog.   
-   * Kommunikation vil foregå på Facebook og Discord. 
+   * Vi vil også benytte github til fx. skriftligt arbejde, koder og logbog.   
+   * Kommunikation vil foregå på Facebook, Discord og Microsoft Teams. 
 
 
 | Kontaktoplysninger |                                          |
