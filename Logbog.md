@@ -1,1 +1,13 @@
-Welcome to the 2.sem-Gruppe12 logbog!
+## Xxxdag - Projektarbejde
+**Sted:** <text>
+**Tidspunkt:** <text>
+**Forberedelse:**  
+ <text>
+
+**Dagsorden:**  
+ <text>
+
+**Tilstede:**  <text>
+
+**Referat:**  
+ <text>
