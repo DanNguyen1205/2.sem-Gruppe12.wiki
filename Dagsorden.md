@@ -6,6 +6,6 @@ Lave et afsnit med Belbins teamrolle (spindelvæv)
 
 
  
-Skal arbejdes på derhjemme:
+**Skal arbejdes på derhjemme**:
 Alle i gruppen skal sende sin teamrolle til Dan,
 som herefter vil lave en model af gruppens teamroller i excel.
