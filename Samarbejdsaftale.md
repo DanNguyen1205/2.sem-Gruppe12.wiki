@@ -39,7 +39,7 @@
    * Huske at hjælpe hinanden når der er brug for det. 
 
 **Værktøjer** 
-   * Alt skriftligt arbejde vil foregå på microsoft word, mens alt arbejde med koder foregår på valgfrit program. 
+   * Alt skriftligt arbejde vil foregå på microsoft office applikationer via microsoft teams, mens alt arbejde med koder foregår på valgfrit program. 
    * På github vil alt vores arbejde komme til at være, det vil sige alt skriftligt arbejde, koder og logbog.   
    * Kommunikation vil foregå på Facebook og Discord. 
 
