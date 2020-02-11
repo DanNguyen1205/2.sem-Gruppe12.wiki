@@ -1,13 +1,32 @@
-## Xxxdag - Projektarbejde
-**Sted:** <text>
-**Tidspunkt:** <text>
+## Tirsdag - Projektarbejde
+**Sted:** ø22-508-0 plads E.
+**Tidspunkt:** 8:00-15:30
 **Forberedelse:**  
- <text>
+Være færdige med vores samarbejdsaftale, vejlederaftale. 
 
 **Dagsorden:**  
- <text>
 
-**Tilstede:**  <text>
+
+**Tilstede:**  Danny, Tarik, Mark, Abdul, Dan og Timmy
 
 **Referat:**  
- <text>
+
+Nyeste referat øverst.  
+
+Skriv en liste med vores navne øverst med billeder så vejleder husker vores navne. 
+
+For at få feedback, skal der skrives til vejlederen senest fredag aften kl. 19 
+
+Meddele fravær til hele gruppen og vejleder 
+
+Nævne at vi arbejder med Microsoft programmer (word). 
+
+ 
+
+Hvad vi mangler: 
+
+Gik i dybden på belbin-rollerne 
+
+Opret rapport og skriv et punkt om vores team (belbin-roller, hvordan vi arbejder som team). 
+
+Belbin-diagram/model med excel for at se, hvad vi mangler. 
