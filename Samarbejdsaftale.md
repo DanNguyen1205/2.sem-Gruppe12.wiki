@@ -45,9 +45,9 @@
 
 | Kontaktoplysninger |                                          |
 |--------------------|------------------------------------------|
-| Anders             | larse19@student.sdu.dk |
-| Emma               | embov17@student.sdu.dk  |
-| Lasse              | lasch19@student.sdu.dk  |
-| Vincent            | vibjo16@student.sdu.dk    |
-| Danny              | daly19@student.sdu.dk    |
-| Samuel             | sanjr19@student.sdu.dk  |
+| Dan Nguyen         | dangu19@student.sdu.dk |
+| Tarik Oksuz        | embov17@student.sdu.dk  |
+| Danny Ly           | lasch19@student.sdu.dk  |
+| Mark Han           | maha619@student.sdu.dk  |
+| Timmy Tran         | ttran19@student.sdu.dk    |
+| Abdul Akhtar       | sanjr19@student.sdu.dk  |
