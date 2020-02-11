@@ -14,7 +14,8 @@ Godkende samarbejdsaftale, vejlederaftale. Finde ud af hvad vi skal gå i gang m
 Vi har færdiggjort vores samarbejdsaftale og vejlederaftale, der er blevet godkendte. Desuden er vi begyndt
 at analysere problemet stillet af tv2.
 
-Samtale med vejleder: 
+**Samtale med vejleder:** 
+
 Nyeste referat øverst.  
 
 Skriv en liste med vores navne øverst med billeder så vejleder husker vores navne. 
