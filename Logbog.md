@@ -22,6 +22,8 @@ Meddele fravær til hele gruppen og vejleder
 
 Nævne at vi arbejder med Microsoft programmer (word). 
 
+Sende besked til vejleder når dagsordenen og logbogen ligger klar
+
  
 
 Hvad vi mangler: 
