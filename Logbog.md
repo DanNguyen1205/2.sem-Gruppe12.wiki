@@ -8,6 +8,54 @@
 | Abdul Akhtar       | abakh19@student.sdu.dk  | 
 
 
+***
+
+## Tirsdag 18/02-2020 - Projektarbejde
+**Sted:** ø22-508-0 plads E.
+**Tidspunkt:** 8:00-15:30
+
+**Forberedelse:**  
+Kigge på inceptionsfasen. Finde ud af hvad denne fase indeholder. Samt være forberedt på at skrive inceptionsdokumentet. 
+
+**Dagsorden:**  
+Få godkendt samarbejdsaftale, vejlederaftale og blive færdige med projektforslaget. Begynde på kravspecifikationen og rapporten. 
+
+**Tilstede:**  Abdul, Dan, Danny Mark, Tarik og Timmy.
+
+**Referat:**  
+Vi er begyndt at lave kravspecifikationen og med dele af rapporten.
+
+**Samtale med vejleder:** 
+
+Tre ting: 
+
+Klasse diagram 
+
+Kravliste 
+
+Use-cases 
+
+De ting, der ikke kan skrives i use-cases kan skrives i kravlisten. 
+
+I anden iteration skal der være en database.  
+
+Prioritere alle vores krav. Vi kan ikke nå alt. Hvis der er nogle af kravene, der ikke nås behøves der ikke at stå en hel masse detaljer under.  
+
+Henrik kan ikke nå at svare på mails op tirsdagen. Så mails skal sendes minimum dagen før.  
+
+Sende links til de ting vi vil have han skal kigge på.  
+
+Inceptionsdokument (Det får vi karakter for, som kommer til at være en del af den endelige karakter), kravspecifikation kommer til at tage lang tid. Inceptionsdokumentet ses som del af vores rapport. Der kan skrives om lignende systemer som fx BBC og DR. Online databaser for film kan have noget der ligner.  
+
+Lave en tabel og skrive om de forskellige systemer og features som de forskellige systemer har.   
+
+Sætte vores eget system og vise hvad vores system skal kunne.  
+
+Skrive G12 – ST i titlen når vi skriver mail.  
+
+
+***
+
 ## Tirsdag 11/02-2020 - Projektarbejde
 **Sted:** ø22-508-0 plads E.
 **Tidspunkt:** 8:00-15:30
@@ -21,7 +69,7 @@ Godkende samarbejdsaftale, vejlederaftale. Finde ud af hvad vi skal gå i gang m
 **Tilstede:**  Danny, Tarik, Mark, Abdul, Dan og Timmy
 
 **Referat:**  
-Vi har færdiggjort vores samarbejdsaftale og vejlederaftale, der er blevet godkendte. Desuden er vi begyndt
+Vi har færdiggjort vores samarbejdsaftale og vejlederaftale. Desuden er vi begyndt
 at analysere problemet stillet af tv2.
 
 **Samtale med vejleder:** 
