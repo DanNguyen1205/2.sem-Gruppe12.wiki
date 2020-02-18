@@ -12,6 +12,7 @@
    * Vejlederen får en mail om at dagsordenen er klar på github til møderne hver uge.
    * Der forventes at gruppen sender en e-mail til vejlederen om spørgsmål inden fredag kl 7:00, så vejlederen har tid til 
      at forberede dem.
+ 
 
 **Møderne**
    * At vejleder møder op.
