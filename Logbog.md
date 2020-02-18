@@ -1,7 +1,7 @@
 | Kontaktoplysninger |                                          | 
 |--------------------|------------------------------------------| 
 | Dan Nguyen         | dangu19@student.sdu.dk |
-| Tarik Oksuz        | tauks19@student.sdu.dk  | 
+| ![test](https://www.google.com/search?q=pic&tbm=isch&ved=2ahUKEwiB9f_HntvnAhWNwaYKHdUYBDoQ2-cCegQIABAA&oq=pic&gs_l=img.3..35i39l2j0l8.3110.3393..3595...0.0..0.155.243.1j1......0....1..gws-wiz-img.9idUz-xVKxo&ei=5epLXsHuLI2DmwXVsZDQAw&bih=757&biw=1600#imgrc=igUvhVcxMorBOM) Oksuz        | tauks19@student.sdu.dk  | 
 | Danny Ly           | daly19@student.sdu.dk  | 
 | Mark Han           | maha619@student.sdu.dk  | 
 | Timmy Tran         | ttran19@student.sdu.dk  | 
