@@ -1,3 +1,13 @@
+| Kontaktoplysninger |                                          |
+|--------------------|------------------------------------------|
+| Dan Nguyen         | dangu19@student.sdu.dk |![](https://webhotel.sdu.dk/prod/studentrules/picture.php)
+| Tarik Oksuz        | tauks19@student.sdu.dk  |
+| Danny Ly           | daly19@student.sdu.dk  |
+| Mark Han           | maha619@student.sdu.dk  |
+| Timmy Tran         | ttran19@student.sdu.dk  |
+| Abdul Akhtar       | abakh19@student.sdu.dk  |
+
+
 ## Tirsdag 11/02-2020 - Projektarbejde
 **Sted:** ø22-508-0 plads E.
 **Tidspunkt:** 8:00-15:30
