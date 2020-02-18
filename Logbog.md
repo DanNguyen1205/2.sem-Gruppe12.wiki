@@ -49,9 +49,9 @@ Inceptionsdokument (Det får vi karakter for, som kommer til at være en del af 
 
 Lave en tabel og skrive om de forskellige systemer og features som de forskellige systemer har.   
 
-Sætte vores eget system og vise hvad vores system skal kunne.  
+Sætte vores eget system ind og marker hvad vores system skal kunne.  
 
-Skrive G12 – ST i titlen når vi skriver mail.  
+Skrive G12 – ST i titlen når vi skriver mail til Henrik.
 
 
 ***
