@@ -18,12 +18,12 @@
 Kigge på inceptionsfasen. Finde ud af hvad denne fase indeholder. Samt være forberedt på at skrive inceptionsdokumentet. 
 
 **Dagsorden:**  
-Få godkendt samarbejdsaftale, vejlederaftale og blive færdige med projektforslaget. Begynde på kravspecifikationen og rapporten. 
+Få godkendt samarbejdsaftale, vejlederaftale og blive færdige med projektforslaget. Begynde på kravspecifikationen og rapporten. Kigge på belbinsteamroller og få et overblik vha. diagrammer.
 
 **Tilstede:**  Abdul, Dan, Danny Mark, Tarik og Timmy.
 
 **Referat:**  
-Vi er begyndt at lave kravspecifikationen og med dele af rapporten.
+Vi er begyndt at lave kravspecifikationen og med dele af rapporten. Vi har lavet diagrammer i forhold til belbinsteamroller, som giver os en bedre oversigt af gruppen.
 
 **Samtale med vejleder:** 
 
