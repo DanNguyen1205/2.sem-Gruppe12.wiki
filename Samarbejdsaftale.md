@@ -8,7 +8,7 @@
    * Hvordan man udnytter software processer/modeller til at strukturere forløbet (UP)
 
 **Individuel indsats**
-   * Alle møder op til undervisning og øvelsestimer, hvis dette ikke overholdes sørger personen for at læse op og lave 
+   * Alle møder op til undervisningen og øvelsestimerne, hvis dette ikke overholdes sørger personen for at læse op og lave 
      opgaverne inden næste møde.
    * Det forventes at alle gruppemedlemmer mødes på det aftalte tidspunkt.
    * Hvis der bliver givet lektier for i gruppen, er det forventet at det laves, men hvis der er behov for hjælp skal det 
@@ -31,7 +31,7 @@
      5. Timmy
      6. Abdul
 
-   * Referenten står også for logbog
+   * Referenten står også for logbog samt at skrive en mail til vejlederen.
 
 **Arbejdsfordeling**
    * I rapporten har hvert gruppemedlem specifikke afsnit som de har ansvar for. 
