@@ -9,4 +9,4 @@
 **Skal arbejdes på derhjemme**:
 * Alle i gruppen skal sende sin teamrolle til Dan,
   som herefter vil lave en model af gruppens teamroller i excel.
-* Alle i gruppen undersøger problem analyse. 
+* Alle i gruppen undersøger problemanalyse. 
