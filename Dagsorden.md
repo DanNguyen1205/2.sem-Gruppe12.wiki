@@ -1,3 +1,15 @@
+# Tirsdag. 15/02/2020
+**Dagsorden**
+ * Begynde at skrive i inceptionsdokumentet. 
+ * Skrive på kravspecifikationen
+
+ 
+**Skal arbejdes på derhjemme**:
+* Forberede sig på at forstå hvad inceptionsfasen indebærer.
+ 
+
+***
+
 # Tirsdag. 18/02/2020
 **Dagsorden**
  * Langsomt begynde på rapporten, kig på afgrænsing og problemanalysen.
