@@ -1,4 +1,4 @@
-# Tirsdag. 15/02/2020
+# Tirsdag. 25/02/2020
 **Dagsorden**
  * Begynde at skrive i inceptionsdokumentet. 
  * Skrive på kravspecifikationen
