@@ -10,8 +10,9 @@
    * Vejlederen kan forvente en ordstyrer til hver vejledermøde.
    * Gruppen arbejder under eget ansvar i studiet.
    * Vejlederen får en mail om at dagsordenen er klar på github til møderne hver uge.
-   * Der forventes at gruppen sender en e-mail til vejlederen om spørgsmål inden fredag kl 7:00, så vejlederen har tid til 
+   * Der forventes at gruppen sender en e-mail til vejlederen om spørgsmål inden fredag kl 19:00, så vejlederen har tid til 
      at forberede dem.
+   * Gruppen skal også sende links til det gruppen vil have vejlederen skal læse igennem. Og ved større dokumenter skal der beskrives præcis hvad der skal læses igennem.
  
 
 **Møderne**
