@@ -7,6 +7,39 @@
 | Timmy Tran         | ttran19@student.sdu.dk  | 
 | Abdul Akhtar       | abakh19@student.sdu.dk  | 
 
+***
+
+## Tirsdag 18/02-2020 - Projektarbejde
+**Sted:** ø29-508a-3
+**Tidspunkt:** 11:00-16:00
+
+**Forberedelse:**  
+viderearbejde med use-cases, og gør dem mere komplekse. (læs gerne kravene fra TV2 ekstra grundigt igennem for at spotte eventuelle krav, som vi ikke lagde mærke til). Klassediagram. 
+
+**Dagsorden:**  
+Use-case diagram, aktørliste, brugsmønsterliste. 
+
+**Tilstede:**  Dan, Danny, Mark og Timmy.
+
+**Referat:**  
+Vi har lavet use-case diagram, aktørliste, brugsmønsterliste. Vi er også begyndt på poster til postersession samt klargjort spørgsmål til TV2
+
+**Samtale med vejleder:** 
+Fremover gå ned til det officielle gruppelokale. ca. 15.00
+
+Aktørliste: fylder en smule for meget. Federe skrift ved navn, og kursiv ved beskrivelse.
+
+Use-case: A & B flow. Skal være mere komplekts
+
+Poster: evt. leg videre. Modeller og andet grafik
+
+Spørgsmål til. TV2: pas på med ja/nej spørgsmål
+Flere spørgsmål:
+* Hvilken rejse skal man forvente at brugeren skal igennem, når de bruger systemet? 
+* Problemet med den måde som det foregår på i dag?
+
+Inceptionsdokument: faglig vidensgrundlag: 2 seperate ting. Den ene er at kigge på de alternative løsninger på markedet. Den anden er de ting som kan bruges, som vi har fra de andre kurser.
+
 
 ***
 
