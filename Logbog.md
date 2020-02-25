@@ -9,7 +9,7 @@
 
 ***
 
-## Tirsdag 18/02-2020 - Projektarbejde
+## Tirsdag 25/02-2020 - Projektarbejde
 **Sted:** ø29-508a-3
 **Tidspunkt:** 11:00-16:00
 
