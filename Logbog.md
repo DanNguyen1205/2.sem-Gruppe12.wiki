@@ -8,18 +8,34 @@
 | Abdul Akhtar       | abakh19@student.sdu.dk  | 
 
 ***
+## Onsdag 26/02-2020 - Projektarbejde
+**Sted:** ø27-608-3
+**Tidspunkt:** 10:00 - 14:30
+**Tilstede:** Tarik, Danny, Timmy, Mark og Dan
+**Fraværende:** Abdul (lovligt)
+
+**Forberedelse: **
+Kigge på kassediagram og inceptionsdokumentet. 
+Lave flere use-case til krav.
+
+**Dagorden: **
+Vi kiggede igennem projektcasen og skrev alle krav på en tabel hvor vi har vurderet kravprioriteringen med "Very high", "high", "medium" og "low", samt givet hver krav et unikt ID.
+
+Dernæst skrev vi 6 use case til de krav som vi tænkte var vigtigst.
+
 
 ## Tirsdag 25/02-2020 - Projektarbejde
 **Sted:** ø29-508a-3
 **Tidspunkt:** 11:00-16:00
+**Tilstede:**  Dan, Danny, Mark og Timmy.
+**Fraværende:** Abdul (lovligt), Tarik (lovligt)
+**Roller:** Danny (ordstyrer), Mark(Referent/logbog)
 
 **Forberedelse:**  
 viderearbejde med use-cases, og gør dem mere komplekse. (læs gerne kravene fra TV2 ekstra grundigt igennem for at spotte eventuelle krav, som vi ikke lagde mærke til). Klassediagram. 
 
 **Dagsorden:**  
 Use-case diagram, aktørliste, brugsmønsterliste. 
-
-**Tilstede:**  Dan, Danny, Mark og Timmy.
 
 **Referat:**  
 Vi har lavet use-case diagram, aktørliste, brugsmønsterliste. Vi er også begyndt på poster til postersession samt klargjort spørgsmål til TV2
