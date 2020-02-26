@@ -1,3 +1,11 @@
+**Dagsorden**
+ * Færdiggøre Use-case 
+ * Læse TV2-krav igennem igen. 
+ * Lave poster
+
+
+***
+
 # Tirsdag. 25/02/2020
 **Dagsorden**
  * Begynde at skrive i inceptionsdokumentet. 
