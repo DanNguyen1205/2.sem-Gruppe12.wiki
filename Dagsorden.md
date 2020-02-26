@@ -1,7 +1,9 @@
+# Onsdag 26/02/2020
 **Dagsorden**
  * Færdiggøre Use-case 
  * Læse TV2-krav igennem igen. 
  * Lave poster
+ * Færdiggøre spørgsmål til TV2
 
 
 ***
