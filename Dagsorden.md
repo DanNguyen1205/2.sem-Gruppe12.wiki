@@ -1,3 +1,14 @@
+# Tirsdag 26/02/2020
+**Dagsorden**
+ * Arbejde med use-case diagram
+ * Lave UML diagram
+ * Der er TV2 møde i dag
+ * Begynde at fylde på inceptionsdokumentet
+
+
+***
+
+
 # Onsdag 26/02/2020
 **Dagsorden**
  * Færdiggøre Use-case 
