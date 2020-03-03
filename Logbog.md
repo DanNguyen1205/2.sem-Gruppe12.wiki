@@ -9,7 +9,7 @@
 
 ***
 ## Onsdag 26/02-2020 - Projektarbejde
-**Sted: ø27-608-3
+**Sted**: ø27-608-3
 **Tidspunkt:** 10:00 - 14:30
 **Tilstede:** Tarik, Danny, Timmy, Mark og Dan
 **Fraværende:** Abdul (lovligt)
