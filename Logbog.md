@@ -18,7 +18,7 @@
 Kigge på kassediagram og inceptionsdokumentet. 
 Lave flere use-case til krav.
 
-**Dagorden: **
+**Dagorden:**
 Vi kiggede igennem projektcasen og skrev alle krav på en tabel hvor vi har vurderet kravprioriteringen med "Very high", "high", "medium" og "low", samt givet hver krav et unikt ID.
 
 Dernæst skrev vi 6 use case til de krav som vi tænkte var vigtigst.
