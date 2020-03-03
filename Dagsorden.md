@@ -1,4 +1,4 @@
-# Tirsdag 26/02/2020
+# Tirsdag 03/03-2020
 **Dagsorden**
  * Arbejde med use-case diagram
  * Lave UML diagram
@@ -9,7 +9,7 @@
 ***
 
 
-# Onsdag 26/02/2020
+# Onsdag 26/02-2020
 **Dagsorden**
  * Færdiggøre Use-case 
  * Læse TV2-krav igennem igen. 
@@ -19,7 +19,7 @@
 
 ***
 
-# Tirsdag. 25/02/2020
+# Tirsdag. 25/02-2020
 **Dagsorden**
  * Begynde at skrive i inceptionsdokumentet. 
  * Skrive på kravspecifikationen
@@ -31,7 +31,7 @@
 
 ***
 
-# Tirsdag. 18/02/2020
+# Tirsdag. 18/02-2020
 **Dagsorden**
  * Langsomt begynde på rapporten, kig på afgrænsing og problemanalysen.
  * Kig på hvad andre tv-stationer end tv2 har gjort og om det er muligt at løse problemet. 
