@@ -8,6 +8,22 @@
 | Abdul Akhtar       | abakh19@student.sdu.dk  | 
 
 ***
+## Onsdag 10/03-2020 - Projektarbejde
+**Sted**: Ø22-508-0
+**Tidspunkt:** 09:30 - 15:30
+**Tilstede:** Tarik, Danny, Timmy, Mark, Dan og Abdul
+**Fraværende:** Mark(lovligt)
+
+**Forberedelse:**
+Overholdelse af frister for aflevering. Klassediagram
+Mere fokus på grafisk fremstilling, tidslinje, nøgleord, postersession.
+Evt. benytte vejleder pr. mail. 
+
+**Dagorden:**
+Kigge på kassediagram, poster, user case baseret, rapport og specificeret krav. 
+Lave flere use-case til krav.
+
+***
 ## Onsdag 26/02-2020 - Projektarbejde
 **Sted**: ø27-608-3
 **Tidspunkt:** 10:00 - 14:30
