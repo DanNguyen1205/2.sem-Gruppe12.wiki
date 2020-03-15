@@ -8,6 +8,15 @@
 | Abdul Akhtar       | abakh19@student.sdu.dk  | 
 
 ***
+## Lørdag 14/03-2020 - Projektarbejde
+**Sted**: Hjemme
+**Tidspunkt:** 10:30 - 14:00
+
+**Referat:** 
+For at nå afleveringsfristen d. 16/03-2020 kl 18 har vi valgt at mødes over discord i dag for at snakke om inceptionsdokumentet og få skrevet mere på. 
+
+***
+
 ## Tirsdag 10/03-2020 - Projektarbejde
 **Sted**: Ø22-508-0
 **Tidspunkt:** 09:30 - 15:30
@@ -19,11 +28,12 @@ Overholdelse af frister for aflevering. Klassediagram
 Mere fokus på grafisk fremstilling, tidslinje, nøgleord, postersession.
 Evt. benytte vejleder pr. mail. 
 
-**Dagorden:**
+**Referat:**
 Kigge på kassediagram, poster, user case baseret, rapport og specificeret krav. 
 Lave flere use-case til krav.
 
 ***
+
 <placeholder> ??? 
 Vi mangler at skrive for den 3. marts.
 
@@ -41,7 +51,7 @@ Vi mangler at skrive for den 3. marts.
 Kigge på kassediagram og inceptionsdokumentet. 
 Lave flere use-case til krav.
 
-**Dagorden:**
+**Referat:**
 Vi kiggede igennem projektcasen og skrev alle krav på en tabel hvor vi har vurderet kravprioriteringen med "Very high", "high", "medium" og "low", samt givet hver krav et unikt ID.
 
 Dernæst skrev vi 6 use case til de krav som vi tænkte var vigtigst.
