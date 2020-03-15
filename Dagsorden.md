@@ -1,5 +1,19 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
+***
 
+***
+
+# Tirsdag 10/03-2020
+**Dagsorden**
+* Klassediagram
+* Tidslinje 
+* Postersession. 
+* Kigge på kassediagram
+* Specificeret krav. 
+* Lave flere use-case til krav.
+
+
+***
 
 # Tirsdag 03/03-2020
 **Dagsorden**
@@ -31,6 +45,13 @@
 **Skal arbejdes på derhjemme**:
 * Forberede sig på at forstå hvad inceptionsfasen indebærer.
  
+***
+
+# Onsdag. 19/02-2020
+**Dagsorden**
+* Kigge på inceptionsdokumentet
+* Kravspecifikation
+* Belbinsteamroller
 
 ***
 
