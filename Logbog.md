@@ -44,6 +44,9 @@ Lave flere use-case til krav.
 **Tidspunkt:** 9:30 - 16:00
 **Tilstede:** Tarik, Danny, Timmy, Mark, Dan og Abdul
 
+**Dagsorden:**
+* Der er TV2 møde i dag. Så forbered spørgsmål til dem. 
+
 **Forberedelse:**
 Forberede spørgsmål til TV2 da der er TV2 møde i dag. 
 
