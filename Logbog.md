@@ -11,6 +11,7 @@
 ## Lørdag 14/03-2020 - Projektarbejde
 **Sted**: Hjemme
 **Tidspunkt:** 10:30 - 14:00
+**Tilstede:** Alle
 
 **Referat:** 
 For at nå afleveringsfristen d. 16/03-2020 kl 18 har vi valgt at mødes over discord i dag for at snakke om inceptionsdokumentet og få skrevet mere på. 
