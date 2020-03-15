@@ -1,7 +1,6 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
 ***
 
-***
 
 # Tirsdag 10/03-2020
 **Dagsorden**
