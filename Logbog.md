@@ -48,10 +48,10 @@ Lave flere use-case til krav.
 Forberede spørgsmål til TV2 da der er TV2 møde i dag. 
 
 **Referat:**
-Arbejde med use-case diagram
-Lave UML diagram
-Begynde at fylde på inceptionsdokumentet
-TV2 møde i dag fra kl 14:00. 
+* Arbejde med use-case diagram
+* Lave UML diagram
+* Begynde at fylde på inceptionsdokumentet
+* TV2 møde i dag fra kl 14:00. 
 
 ***
 
