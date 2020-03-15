@@ -72,6 +72,34 @@ Flere spørgsmål:
 
 Inceptionsdokument: faglig vidensgrundlag: 2 seperate ting. Den ene er at kigge på de alternative løsninger på markedet. Den anden er de ting som kan bruges, som vi har fra de andre kurser.
 
+***
+
+## Onsdag 19/02-2020 - Projektarbejde
+**Sted:** Hjemmefra over discord.
+**Tidspunkt:** 10:00-14:00
+
+**Dagsorden:**  
+Lave diagrammer over vores teamroller i belbin og lave kravspecifikation
+
+**Tilstede:**  Danny, Tarik, Mark, Abdul, Dan og Timmy
+
+**Referat:**  
+Vi valgte at blive hjemme i dag og snakke over discord. Vi begynde at lave et diagram for belbinsteamroller og kravspecifikationen.
+
+**Samtale med vejleder:** 
+
+Nyeste referat øverst.  
+
+Skriv en liste med vores navne øverst med billeder så vejleder husker vores navne. 
+
+For at få feedback, skal der skrives til vejlederen senest fredag aften kl. 19 
+
+Meddele fravær til hele gruppen og vejleder 
+
+Nævne at vi arbejder med Microsoft programmer (word). 
+
+Sende besked til vejleder når dagsordenen og logbogen ligger klar
+
 
 ***
 
