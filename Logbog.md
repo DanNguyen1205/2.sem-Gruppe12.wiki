@@ -13,6 +13,9 @@
 **Tidspunkt:** 10:30 - 14:00
 **Tilstede:** Alle
 
+**Dagsorden:**
+Lave inceptionsdokumentet
+
 **Referat:** 
 For at nå afleveringsfristen d. 16/03-2020 kl 18 har vi valgt at mødes over discord i dag for at snakke om inceptionsdokumentet og få skrevet mere på. Her nåede vi at lave cirka halvdelen af den og aftalte af lave resten den kommende dag.
 
