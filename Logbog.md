@@ -24,6 +24,13 @@ Kigge på kassediagram, poster, user case baseret, rapport og specificeret krav.
 Lave flere use-case til krav.
 
 ***
+<placeholder> ??? 
+Vi mangler at skrive for den 3. marts.
+
+
+
+***
+
 ## Onsdag 26/02-2020 - Projektarbejde
 **Sted**: ø27-608-3
 **Tidspunkt:** 10:00 - 14:30
