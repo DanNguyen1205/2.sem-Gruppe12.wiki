@@ -8,6 +8,18 @@
 | Abdul Akhtar       | abakh19@student.sdu.dk  | 
 
 ***
+## Tirsdag 14/04-2020 - Projektarbejde
+**Sted**: Hjemme
+**Tidspunkt:** 11 - 17
+**Fraværende:** Abdul, Danny 
+
+**Dagsorden:**
+lave CPS til aflevering d. 19 april. EAST-ADL.
+
+**Referat:** 
+Gruppen har brugt tirsdagen som er aftalt mødetid for gruppen for at lave den tællende aktivitet i CPS omhandlende EAST-ADL dokumenterne, som er til d. 19 april. Herudover havde gruppen vejledermøde kl 16. gennem microsoft teams. hvor gruppen fik svar på diverse spørgsmål og mere information til hvad der skal foregå næste uge.
+
+***
 ## Lørdag 14/03-2020 - Projektarbejde
 **Sted**: Hjemme
 **Tidspunkt:** 10:30 - 14:00
