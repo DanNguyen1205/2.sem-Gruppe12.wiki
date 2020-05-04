@@ -8,6 +8,30 @@
 | Abdul Akhtar       | abakh19@student.sdu.dk  | 
 
 ***
+## fredag 01/05-2020 - vejledermøde
+**Sted**: Hjemme
+**Tidspunkt:** 13:30 - 14:00
+**Fraværende:** Tarik 
+
+**Dagsorden:**
+Vejledermøde omkring projektet, inceptionsdokumentet og mangler
+
+**Referat:** 
+Gruppen mødtes med vejlederen i 30 minutter idag, da vejledningen rykkede vejledermødet fra tirsdag grundet at det var for sent, og fordi gruppen fokuserede på de tællende aktiviter. Her blev gruppen så fortalt om hvilke mangler projektet har, og hvad der kan gøres bedre. Heriblandt fik vi feedback på inceptionsdokumentet. Vejlederen forklarede hvordan programmet skulle være for at være optimalt for vores system. Nogle ting skal rykkes til datalaget og der skal være klasser i domænelaget der håndterer dem.
+
+***
+## Tirsdag 12/04-2020 - Fremlæggelse af 1# iteration
+**Sted**: Hjemme
+**Tidspunkt:** 14 - 16
+**Tilstede:** Alle  
+
+**Dagsorden:**
+Fremlæggelse om gruppens projekt, samt hører andre grupper og deres projekt.
+
+**Referat:** 
+Gruppen havde aftalt hvem der skulle fremlægge og hvem der tog referat. Herefter blev alle grupper ringet op af vejlederen og præsentationerne gik i gang, da alle grupper havde fremlagt, var vores gruppe den sidste. Her havde vi ikke selv meget at vise som de andre grupper, så derfor, på baggrund and fremlæggelserne indså vi at vi var bagud og havde brug for meget arbejde for at gøre projektet færdigt. Næste uge er der ikke aftalt noget da der er tællende aktivitet i VOP, DM og CPS.
+
+***
 ## Tirsdag 14/04-2020 - Projektarbejde
 **Sted**: Hjemme
 **Tidspunkt:** 11 - 17
